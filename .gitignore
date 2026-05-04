@@ -1,0 +1,6 @@
+site/
+*.pdf
+whitepaper.html
+whitepaper_raw.html
+__pycache__/
+.DS_Store

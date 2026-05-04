@@ -1,0 +1,85 @@
+site_name: Second Order Research
+site_description: Pricing what markets miss — independent macroeconomic research on second-order supply chain disruptions.
+site_url: https://secondorderresearch.com
+copyright: "© 2026 Second Order Research. For informational purposes only. Not investment advice."
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Source Serif 4
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+    - toc.follow
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - Home: index.md
+  - Research:
+    - Energy Markets:
+      - Timeline of Events: research/01_timeline_of_events.md
+      - Oil Price Impact: research/03_oil_prices.md
+      - Bunker Fuel & Persian Gulf: research/04_bunker_fuel.md
+      - LNG & Asian Power Crisis: research/07_lng_power_shortage.md
+      - Diesel & Jet Fuel: research/08_diesel_jet_fuel.md
+      - Crude Types & Refinery Products: research/10_crude_types_refinery_products.md
+      - Government Fuel Price Controls: research/18_fuel_price_controls.md
+      - East Asia Asymmetric Fuel Shortage: research/19_east_asia_fuel_shortage.md
+    - Supply Chain:
+      - Shipping Cost Impact: research/05_shipping_impact.md
+      - Petrochemicals — Naphtha & Feedstocks: research/06_petrochemicals.md
+      - Petrochemical Manufacturing Cascade: research/12_petrochemical_manufacturing_cascade.md
+      - Supply Restart Lag & Shipping Pipeline: research/11_restart_lag_shipping_pipeline.md
+    - Commodities & Metals:
+      - Fertilizer Crisis & Food Supply: research/09_fertilizer_food_supply.md
+      - Copper, Sulfur & Metals: research/16_copper_sulfur_metals.md
+    - Technology & Infrastructure:
+      - Helium Shortage: research/13_helium_shortage.md
+      - AI Datacenter Buildout Disruptions: research/14_ai_datacenter_buildout.md
+    - Financial Markets:
+      - S&P 500 & Equity Market Impact: research/02_sp500_impact.md
+      - Airline Fuel Hedging: research/15_airline_fuel_hedging.md
+      - Manufacturing Worker Impact: research/17_manufacturing_worker_impact.md
+
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.smartsymbols
+  - attr_list
+  - md_in_html
+
+extra:
+  social:
+    - icon: fontawesome/solid/envelope
+      link: mailto:research@secondorderresearch.com
+      name: research@secondorderresearch.com

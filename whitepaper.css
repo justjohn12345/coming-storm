@@ -1,0 +1,281 @@
+/* ============================================================
+   The Coming Storm — Second Order Research
+   PDF Stylesheet
+   ============================================================ */
+
+/* --- PAGE SETUP --- */
+@page {
+  size: letter portrait;
+  margin: 0.85in 0.85in 0.85in 0.85in;
+}
+
+/* --- BASE --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 10.5pt;
+  line-height: 1.68;
+  color: #1c1c1e;
+  background: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- COVER: H1 title --- */
+h1 {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 30pt;
+  font-weight: 800;
+  text-align: center;
+  color: #001a4d;
+  margin: 28pt 0 6pt 0;
+  letter-spacing: -0.8px;
+  line-height: 1.1;
+}
+
+/* Cover subtitle: the H2 immediately after H1 */
+h1 + h2 {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 14pt;
+  font-weight: 400;
+  font-style: italic;
+  color: #2c4a8c;
+  text-align: center;
+  border: none !important;
+  margin: 0 0 14pt 0;
+  padding: 0;
+  letter-spacing: 0;
+  page-break-before: auto !important;
+}
+
+/* Metadata paragraph (Second Order Research | Published | Draft) */
+h1 + h2 + p {
+  text-align: center;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 9pt;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 0;
+}
+
+/* The HR that follows the cover block */
+h1 + h2 + p + hr {
+  border: none;
+  border-top: 2px solid #001a4d;
+  margin: 14pt 0 22pt 0;
+}
+
+/* --- SECTION HEADERS (H2) --- */
+h2 {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 13.5pt;
+  font-weight: 700;
+  color: #001a4d;
+  margin: 26pt 0 8pt 0;
+  padding-bottom: 5pt;
+  border-bottom: 2px solid #001a4d;
+  letter-spacing: -0.2px;
+  page-break-after: avoid;
+}
+
+/* --- SUBSECTION HEADERS (H3) --- */
+h3 {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 11pt;
+  font-weight: 700;
+  color: #2c4a8c;
+  margin: 20pt 0 6pt 0;
+  padding-bottom: 2pt;
+  border-bottom: 1px solid #c5d3e8;
+  page-break-after: avoid;
+}
+
+/* --- H4 (scenario headers, etc.) --- */
+h4 {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 10.5pt;
+  font-weight: 700;
+  color: #001a4d;
+  margin: 14pt 0 4pt 0;
+  page-break-after: avoid;
+}
+
+/* --- PARAGRAPHS --- */
+p {
+  margin: 0 0 8pt 0;
+}
+
+/* --- HORIZONTAL RULES --- */
+hr {
+  border: none;
+  border-top: 1px solid #c5d3e8;
+  margin: 18pt 0;
+}
+
+/* --- EMPHASIS --- */
+strong {
+  font-weight: 700;
+  color: #001a4d;
+}
+
+em {
+  font-style: italic;
+}
+
+/* --- LINKS --- */
+a {
+  color: #2c4a8c;
+  text-decoration: none;
+}
+
+/* --- LISTS --- */
+ul, ol {
+  margin: 4pt 0 8pt 0;
+  padding-left: 20pt;
+}
+
+li {
+  margin-bottom: 3pt;
+  line-height: 1.55;
+}
+
+li > ul,
+li > ol {
+  margin-top: 3pt;
+  margin-bottom: 3pt;
+  padding-left: 18pt;
+}
+
+li > p {
+  margin: 0;
+}
+
+/* --- TABLES --- */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 8pt;
+  line-height: 1.4;
+  margin: 8pt 0 14pt 0;
+  page-break-inside: avoid;
+}
+
+thead {
+  background-color: #001a4d;
+  color: #ffffff;
+}
+
+thead th {
+  padding: 5pt 7pt;
+  text-align: left;
+  font-weight: 600;
+  border: 1px solid #001a4d;
+  vertical-align: bottom;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f0f4fa;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+tbody td {
+  padding: 4pt 7pt;
+  border: 1px solid #c5d3e8;
+  vertical-align: top;
+}
+
+/* Bold/strong text inside table cells */
+tbody td strong {
+  color: #001a4d;
+}
+
+/* Italic (footnote) lines beneath tables */
+table + p > em,
+table + p em {
+  font-size: 8pt;
+  color: #555;
+  font-style: italic;
+}
+
+/* --- CODE BLOCKS (the timeline, etc.) --- */
+pre {
+  background-color: #f5f7fa;
+  border: 1px solid #c5d3e8;
+  border-left: 4px solid #2c4a8c;
+  padding: 10pt 12pt;
+  font-family: 'Menlo', 'Monaco', 'Courier New', Courier, monospace;
+  font-size: 7.5pt;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  page-break-inside: avoid;
+  margin: 8pt 0 14pt 0;
+  border-radius: 2pt;
+}
+
+code {
+  font-family: 'Menlo', 'Monaco', 'Courier New', Courier, monospace;
+  font-size: 9pt;
+  background-color: #eef1f7;
+  padding: 1pt 3pt;
+  border-radius: 2pt;
+}
+
+pre code {
+  background: none;
+  padding: 0;
+  font-size: inherit;
+}
+
+/* --- BLOCKQUOTE --- */
+blockquote {
+  border-left: 3px solid #2c4a8c;
+  margin: 8pt 0;
+  padding: 4pt 0 4pt 12pt;
+  color: #444;
+  font-style: italic;
+}
+
+/* --- SOURCE DOCUMENTS TABLE (last table — list of docs) --- */
+/* Make it a bit more compact */
+table:last-of-type {
+  font-size: 8pt;
+}
+
+/* --- PRINT RULES --- */
+@media print {
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    color-adjust: exact;
+  }
+
+  h2, h3, h4 {
+    page-break-after: avoid;
+  }
+
+  table {
+    page-break-inside: avoid;
+  }
+
+  pre {
+    page-break-inside: avoid;
+  }
+
+  p {
+    orphans: 3;
+    widows: 3;
+  }
+
+  /* Page break before each Part */
+  h2.part-break {
+    page-break-before: always;
+  }
+}
