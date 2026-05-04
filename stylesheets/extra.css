@@ -1,0 +1,138 @@
+/* ============================================================
+   Second Order Research — MkDocs Material custom theme
+   ============================================================ */
+
+/* --- Brand colors --- */
+:root {
+  --sor-navy:      #001a4d;
+  --sor-blue:      #2c4a8c;
+  --sor-light:     #e8eef8;
+  --sor-accent:    #1565c0;
+  --md-primary-fg-color:        #001a4d;
+  --md-primary-fg-color--light: #2c4a8c;
+  --md-primary-fg-color--dark:  #00102e;
+  --md-primary-bg-color:        #ffffff;
+  --md-accent-fg-color:         #1565c0;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color:        #2c4a8c;
+  --md-primary-fg-color--light: #4a6fb5;
+  --md-primary-fg-color--dark:  #001a4d;
+  --md-accent-fg-color:         #5c8de0;
+}
+
+/* --- Header --- */
+.md-header {
+  background-color: var(--sor-navy);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+}
+
+.md-header__title {
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+/* --- Navigation tabs --- */
+.md-tabs {
+  background-color: #002266;
+}
+
+/* --- Home page: make the title section stand out --- */
+.md-content h1:first-child {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--sor-navy);
+  border-bottom: 3px solid var(--sor-navy);
+  padding-bottom: 0.4rem;
+  margin-bottom: 0.3rem;
+}
+
+/* Subtitle (first H2 after H1 on index page) */
+.md-content article > h1:first-child + h2 {
+  font-size: 1.15rem;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--sor-blue);
+  border-bottom: none;
+  margin-top: 0.2rem;
+}
+
+/* --- Tables --- */
+.md-typeset table:not([class]) {
+  font-size: 0.78rem;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.md-typeset table:not([class]) th {
+  background-color: var(--sor-navy);
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--sor-navy);
+}
+
+.md-typeset table:not([class]) td {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #c5d3e8;
+  vertical-align: top;
+}
+
+.md-typeset table:not([class]) tr:nth-child(even) {
+  background-color: #f0f4fa;
+}
+
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) tr:nth-child(even) {
+  background-color: rgba(255,255,255,0.04);
+}
+
+/* --- Code blocks --- */
+.md-typeset pre {
+  border-left: 4px solid var(--sor-blue);
+}
+
+/* --- Section headers (H2) on research docs --- */
+.md-typeset h2 {
+  border-bottom: 2px solid var(--sor-light);
+  padding-bottom: 0.25rem;
+  color: var(--sor-navy);
+}
+
+[data-md-color-scheme="slate"] .md-typeset h2 {
+  color: #7ba8e8;
+  border-bottom-color: rgba(255,255,255,0.1);
+}
+
+/* --- H3 subheadings --- */
+.md-typeset h3 {
+  color: var(--sor-blue);
+}
+
+[data-md-color-scheme="slate"] .md-typeset h3 {
+  color: #5c8de0;
+}
+
+/* --- Footer --- */
+.md-footer {
+  background-color: var(--sor-navy);
+}
+
+.md-footer-meta {
+  background-color: #00102e;
+}
+
+/* --- Navigation sidebar active item --- */
+.md-nav__item .md-nav__link--active {
+  color: var(--sor-accent);
+  font-weight: 600;
+}
+
+/* --- "Bottom line" bold paragraphs on whitepaper --- */
+.md-typeset strong {
+  color: var(--sor-navy);
+}
+
+[data-md-color-scheme="slate"] .md-typeset strong {
+  color: #9ebcf0;
+}
